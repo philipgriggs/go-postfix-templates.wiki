@@ -4,7 +4,7 @@ Go-postfix-templates is a set of template files for the [custom-postfix-template
 
 Currently available go templates are:
 
-*[numbers](https://github.com/philipgriggs/go-postfix-templates/wiki/numbers#numbers) - a set of conversions for primitive types, eg int to string
+* [numbers](https://github.com/philipgriggs/go-postfix-templates/wiki/numbers#numbers) - a set of conversions for primitive types, eg int to string
 
 * collections - templates for slice operations, eg concatenating two slices
 
