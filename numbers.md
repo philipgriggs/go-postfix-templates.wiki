@@ -1,5 +1,3 @@
-## numbers
-
 The `numbers` postfix templates provides conversions for primitive types.
 
 * `.toInt` - converts the string expression, `$expr$`, to an integer, `$VAR0$`. Any error is assigned to `$VAR1$`.
