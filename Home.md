@@ -4,14 +4,14 @@ Go-postfix-templates is a set of template files for the [custom-postfix-template
 
 Currently available go templates are:
 
-* [numbers](https://github.com/philipgriggs/go-postfix-templates/wiki/numbers#numbers) - a set of conversions for primitive types, eg int to string
+* [numbers](https://github.com/philipgriggs/go-postfix-templates/wiki/numbers) - a set of conversions for primitive types, eg int to string
 
-* collections - templates for slice operations, eg concatenating two slices
+* [collections](https://github.com/philipgriggs/go-postfix-templates/wiki/collections) - templates for slice operations, eg concatenating two slices
 
-* testing - templates for the assert testing package, eg `assert.True(...)`
+* [testing](https://github.com/philipgriggs/go-postfix-templates/wiki/testing) - templates for the assert testing package, eg `assert.True(...)`
 
-* zerolog - templates for the zerolog logging package
+* [zerolog](https://github.com/philipgriggs/go-postfix-templates/wiki/zerolog) - templates for the zerolog logging package
 
-* zap - templates for the zap logging package
+* [zap](https://github.com/philipgriggs/go-postfix-templates/wiki/zap) - templates for the zap logging package
 
-* misc - miscellaneous templates that do not belong to the other templates
+* [misc](https://github.com/philipgriggs/go-postfix-templates/wiki/misc) - miscellaneous templates that do not belong to the other templates
