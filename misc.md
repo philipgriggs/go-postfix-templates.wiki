@@ -1,0 +1,21 @@
+The `misc` templates are miscellaneous templates that do not belong to the other templates.
+
+* `.wrap` - wraps the error given at `$expr$` with a message provided, `$end$`
+```java
+	ERROR      →  errors.wrap($expr$, "$end$")
+```
+
+* `.marshal` - marshals the variable, `$expr$`, into a json and returns the byte slice representation, `$VAR0$`, and any error, `$VAR1$`
+```java
+	ANY        →  $VAR0$, $VAR1$ := json.Marshal($expr$)
+```
+
+* `.unmarshal` - unmarshals the byte slice, `$expr$`, into the variable, `$VAR0$` and returns any error, `$VAR1$`
+```java
+	BYTESLICE  →  $VAR1$ := json.Unmarshal($expr$, $VAR0$)
+```
+
+* `.now` - generates a unix timestamp and assigns it to the int64, `$expr$`
+```java
+	INT64      →  $expr$ = time.Now().Unix()
+```
