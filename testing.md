@@ -5,9 +5,9 @@ The `testing` postfix templates provides templates for the `assert` testing pack
     ERROR    →  assert.NoError(t, $expr$, "$end$")
 ```
 
-* `.assertEqual` - asserts that the variable, `$expr$`, is equal to the provided variable, `$VAR0$` and provide a failure message at `$end$`
+* `.assertEqual` - asserts that the variable, `$expr$`, is equal to the expected value provided, `$VAR0$` and provide a failure message at `$end$`
 ``` java
-    ANY      →  assert.Equal(t, $expr$, $VAR0$, "$end$")
+    ANY      →  assert.Equal(t, $VAR0$, $expr$, "$end$")
 ```
 
 * `.assertNil` - asserts that the error, pointer or slice, `$expr$`, is `nil` and provides a failure message at `$end$`
