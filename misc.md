@@ -19,3 +19,8 @@ The `misc` templates are miscellaneous templates that do not belong to the other
 ```java
 	INT64      →  $expr$ = time.Now().Unix()
 ```
+
+* `.split` - splits the string, `$expr$`, at the substring `"$VAR0"`, returning a slice of matches
+```java
+	STRING     →  strings.Split($expr$, "$VAR0$")
+```
