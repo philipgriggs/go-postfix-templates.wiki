@@ -29,6 +29,5 @@ The `collections` postfix template provides templates for slice operations. `ARR
 
 * `.deleteElem` - deletes a single element at index, `$VAR0$`, from the slice `$expr$`
 ``` java
-.deleteElem : delete an element
 	ARRAY  →  $expr$ = append($expr$[:$VAR0$], $expr$[$VAR0$+1:]...)
 ```
