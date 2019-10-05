@@ -1,8 +1,13 @@
 The `misc` templates are miscellaneous templates that do not belong to the other templates.
 
-* `.wrap` - wraps the error given at `$expr$` with a message provided, `$end$`
+* `.wrap` - wraps the error given at `$expr$` with a message provided, `$end$`, using the `pkg.errors` package
 ```java
 	ERROR      →  errors.wrap($expr$, "$end$")
+```
+
+* `.wrapf` - uses the native go 1.13 error type to wrap the error given at `$expr$` with a message provided, `$VAR0$`
+```java
+	ERROR      →  fmt.Errorf("$VAR0$: %w", $expr$)
 ```
 
 * `.marshal` - marshals the variable, `$expr$`, into a json and returns the byte slice representation, `$VAR0$`, and any error, `$VAR1$`
